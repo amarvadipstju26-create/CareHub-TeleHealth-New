@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "users": [
+    {"id": "p_101", "name": "Ramesh Kumar", "role": "patient", "medicalHistory": "Hypertension"},
+    {"id": "p_102", "name": "Priya Nair", "role": "patient", "medicalHistory": "Asthma"},
+    {"id": "d_201", "name": "Dr. Anjali Mehta", "role": "doctor", "specialty": "Cardiology"},
+    {"id": "d_202", "name": "Dr. Sharma", "role": "doctor", "specialty": "General medicine"}
+  ],
+  "accessGrants": [
+    {"patientId": "p_101", "doctorId": "d_201", "status": "APPROVED", "grantedAt": "2026-10-16T10:00:00Z"}
+  ],
+  "auditLogs": [],
+  "prescriptions": [],
+  "consults": []
+}
